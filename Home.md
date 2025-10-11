@@ -13,7 +13,6 @@
 
 ##### Tim: <TG09.4>
 ##### Ime tima
-##### Članovi tima: Dorotea Perković - voditelj, Tea Poplašen, Jakov Jauk, Borna Matković, Ivano Markić, Luka Matešković
 
 ##### Nastavnik: Vlado Sruk
 
