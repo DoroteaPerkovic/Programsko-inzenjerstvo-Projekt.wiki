@@ -12,7 +12,7 @@
 # Naziv projekta
 
 ##### Tim: <TG09.4>
-##### Ime tima
+##### Ime tima: Nexify
 
 ##### Nastavnik: Vlado Sruk
 
