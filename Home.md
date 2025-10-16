@@ -9,9 +9,15 @@
 # Programsko inženjerstvo ak.god 2024./2025
 ## Sveučilište u Zagrebu
 ## Fakultet elektrotehnike i računarstva
-# Naziv projekta
+# StanPaln
 
 ##### Tim: <TG09.4>
+* Jakov Jauk - Backend
+* Borna Matković - Frontend
+* Ivano Markić - Backend
+* Luka Matešković - Backend
+* Tea Poplašen - Backend
+* Dorotea Perković - Frontend / Voditelj
 ##### Ime tima: Nexify
 
 ##### Nastavnik: Vlado Sruk
