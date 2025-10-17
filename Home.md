@@ -9,7 +9,7 @@
 # Programsko inženjerstvo ak.god 2025./2026.
 ## Sveučilište u Zagrebu
 ## Fakultet elektrotehnike i računarstva
-# StanPaln
+# StanPlan
 
 ##### Tim: <TG09.4>
 * Jakov Jauk - Backend
