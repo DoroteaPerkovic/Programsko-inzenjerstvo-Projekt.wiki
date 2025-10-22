@@ -9,8 +9,8 @@ Cilj predstaviti kratki opis ključnih sastanaka, **donesenih odluka **i zaduže
 * Datum: u ovom formatu: 15. listopada 2025.
 * Prisustvovali: Tea Poplašen, Jakov Jauk, Ivano Markić, Borna Matković, Luka Matešković, Dorotea Perković 
 * Teme sastanka:
->> * uspostavljena WhatsApp grupa
->> * podjela uloga 
+> * uspostavljena WhatsApp grupa
+> * podjela uloga 
 2. sastanak
 * Datum: u ovom formatu: 15. listopada 2021.
 * Prisustvovali: I.Prezime, I.Prezime
