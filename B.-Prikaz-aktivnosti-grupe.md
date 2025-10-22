@@ -6,17 +6,17 @@ _**Kontinuirano osvježavanje**_
 U ovom dijelu potrebno je redovito osvježavati dnevnik sastajanja/tjedni izvještaj aktivnosti prema predlošku.
 Cilj predstaviti kratki opis ključnih sastanaka, **donesenih odluka **i zaduženja s tjednih sastanaka.
 1. sastanak
-* Datum: u ovom formatu: 15. listopada 2025.
+* Datum: u ovom formatu: 9. listopada 2025.
 * Prisustvovali: Tea Poplašen, Jakov Jauk, Ivano Markić, Borna Matković, Luka Matešković, Dorotea Perković 
 * Teme sastanka:
-> * uspostavljena WhatsApp grupa
-> * podjela uloga 
+> * detaljan opis načina rada
+> * opis zadatka
 2. sastanak
-* Datum: u ovom formatu: 15. listopada 2021.
-* Prisustvovali: I.Prezime, I.Prezime
+* Datum: u ovom formatu: 15. listopada 2025.
+* Prisustvovali: Tea Poplašen, Jakov Jauk, Ivano Markić, Borna Matković, Luka Matešković, Dorotea Perković
 * Teme sastanka:
-> * opis prve teme
-> * opis druge teme
+> * uspostavljena WhatsApp grupa
+> * podjela uloga
 
 # Plan rada
 > Tablični/Gantt/Kanban prikaz 
