@@ -6,26 +6,27 @@ _**Kontinuirano osvježavanje**_
 U ovom dijelu potrebno je redovito osvježavati dnevnik sastajanja/tjedni izvještaj aktivnosti prema predlošku.
 Cilj predstaviti kratki opis ključnih sastanaka, **donesenih odluka **i zaduženja s tjednih sastanaka.
 1. sastanak
-* Datum: u ovom formatu: 15. listopada 2021.
-* Prisustvovali: I.Prezime, I.Prezime
+* Datum: u ovom formatu: 9. listopada 2025.
+* Prisustvovali: Tea Poplašen, Jakov Jauk, Ivano Markić, Borna Matković, Luka Matešković, Dorotea Perković 
 * Teme sastanka:
-> * opis prve teme npr.
->> * LOŠE dogovor načina komunikacije 
->> * BOLJE uspostavljena Discord grupa svih članova  i demonstratora
-> * opis druge teme
-> * poveznica na issue (kratki link npr. #22 vidi [link](https://docs.github.com/en/get-started/writing-on-github/working-with-advanced-formatting/autolinked-references-and-urls)
+> * detaljan opis načina rada
+> * opis zadatka
 2. sastanak
-* Datum: u ovom formatu: 15. listopada 2021.
-* Prisustvovali: I.Prezime, I.Prezime
+* Datum: u ovom formatu: 15. listopada 2025.
+* Prisustvovali: Tea Poplašen, Jakov Jauk, Ivano Markić, Borna Matković, Luka Matešković, Dorotea Perković
 * Teme sastanka:
-> * opis prve teme
-> * opis druge teme
+> * uspostavljena WhatsApp grupa
+> * podjela uloga
 
-# Plan rada
-> Tablični/Gantt/Kanban prikaz 
-> * Prikaz vremenskog plana rada ključnih aktivnosti (tjedna granulacija)
-> * Uključuje akronime angažiranih članova tima
-> TODO: primjer
+# Plan rada  
+| Aktivnost | Dorotea Perković | Jakov Jauk | Luka Matešković | Borna Matković | Ivano Markić | Tea Poplašen |
+|---|:---:|:---:|:---:|:---:|:---:|:---:|
+| Upravljanje projektom | - | - | - | - | - | - |
+| Opis projektnog zadatka | - | - | - | - | - | - |
+| Funkcionalni zahtjevi | - | - | - | - | - | - |
+| Opis pojedinih obrazaca | - | - | - | - | - | - |
+| Dijagram obrazaca | - | - | - | - | - | - |
+| Sekvencijski dijagrami | - | - | - | - | - | - |
 
 # Tablica aktivnosti
 
