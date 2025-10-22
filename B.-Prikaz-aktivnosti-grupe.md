@@ -18,11 +18,15 @@ Cilj predstaviti kratki opis ključnih sastanaka, **donesenih odluka **i zaduže
 > * uspostavljena WhatsApp grupa
 > * podjela uloga
 
-# Plan rada
-> Tablični/Gantt/Kanban prikaz 
-> * Prikaz vremenskog plana rada ključnih aktivnosti (tjedna granulacija)
-> * Uključuje akronime angažiranih članova tima
-> TODO: primjer
+# Plan rada  
+| Aktivnost | Dorotea Perković | Jakov Jauk | Luka Matešković | Borna Matković | Ivano Markić | Tea Poplašen |
+|---|:---:|:---:|:---:|:---:|:---:|:---:|
+| Upravljanje projektom | - | - | - | - | - | - |
+| Opis projektnog zadatka | - | - | - | - | - | - |
+| Funkcionalni zahtjevi | - | - | - | - | - | - |
+| Opis pojedinih obrazaca | - | - | - | - | - | - |
+| Dijagram obrazaca | - | - | - | - | - | - |
+| Sekvencijski dijagrami | - | - | - | - | - | - |
 
 # Tablica aktivnosti
 
