@@ -1,14 +1,10 @@
-| Rev. | Opis promjene/dodatka | Autori  | Datum      |
-| ---- |:--------------------- |:------- |:---------- |
-|  0.1 | Napravljen predložak  |Ime člana| 30.10.2023 |
-|  0.2 |                       |         |            |
-|      |                       |         |            |
+﻿|**Rev.**|**Opis promjene/dodatka**|**Autori**|**Datum**|
+| :- | :- | :- | :- |
+|0\.1|Dodan predložak|Dorotea Perković|11\.10.2025.|
+|0\.2|Dodavanje opsega projektnog zadatka i moguće nadogradnje|Dorotea Perković|17\.10.2025.|
+|0\.3|Cilj projekta i slična rješenja|Tea Poplašen|17\.10.2025.|
+|0\.4|Ispunjavanje dionika u analizi zahtjeva|Borna Matešković|18\.10.2025.|
+|0\.5|Ispunjavanje tablice funkcionalnih zahtjeva|Ivano Markić|18\.10.2025.|
+|0\.6|Ispunjavanje tablice nefunkcionalnih zahtjeva|Jakov Jauk|18\.10.2025.|
+|0\.7|Zainteresirane skupine i mogućnost prilagodbe rješenja|Luka Matešković|19\.10.2025.|
 
-
-* ovo treba biti vidljivo u samoj dinamici promjena repozitorija
-
-> Evidencija promjena sadrži popis promjena izvršenih tijekom cijelo životnog trajanja predmeta evidencije (dokumentacije, projekta i sl.). Osnova svrha je praćenja napretka svake promjene na temelju njezina preispitivanja, odobrenja (ili odbijanja), provedbe, kao i zaključenja. Štoviše, dobar dnevnik promjena sadrži i datum promjene i njegov utjecaj na projekt u smislu rizika, vremena i troškova. Sve te promjene prenose se dionicima.  Štoviše, odbačene promjene također su uključene u povijest promjena.
->
-> Zašto? Olakšano praćenje ključnim dionicima. 
->
-> 
