@@ -6,14 +6,11 @@ _**Kontinuirano osvježavanje**_
 U ovom dijelu potrebno je redovito osvježavati dnevnik sastajanja/tjedni izvještaj aktivnosti prema predlošku.
 Cilj predstaviti kratki opis ključnih sastanaka, **donesenih odluka **i zaduženja s tjednih sastanaka.
 1. sastanak
-* Datum: u ovom formatu: 15. listopada 2021.
-* Prisustvovali: I.Prezime, I.Prezime
+* Datum: u ovom formatu: 15. listopada 2025.
+* Prisustvovali: Tea Poplašen, Jakov Jauk, Ivano Markić, Borna Matković, Luka Matešković, Dorotea Perković 
 * Teme sastanka:
-> * opis prve teme npr.
->> * LOŠE dogovor načina komunikacije 
->> * BOLJE uspostavljena Discord grupa svih članova  i demonstratora
-> * opis druge teme
-> * poveznica na issue (kratki link npr. #22 vidi [link](https://docs.github.com/en/get-started/writing-on-github/working-with-advanced-formatting/autolinked-references-and-urls)
+>> * uspostavljena WhatsApp grupa
+>> * podjela uloga 
 2. sastanak
 * Datum: u ovom formatu: 15. listopada 2021.
 * Prisustvovali: I.Prezime, I.Prezime
