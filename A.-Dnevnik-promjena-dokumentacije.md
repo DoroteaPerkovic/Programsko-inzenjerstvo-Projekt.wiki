@@ -8,4 +8,5 @@
 |0\.6|Ispunjavanje tablice nefunkcionalnih zahtjeva|Jakov Jauk|18\.10.2025.|
 |0\.7|Zainteresirane skupine i mogućnost prilagodbe rješenja|Luka Matešković|19\.10.2025.|
 |0\.8|Dijagrami obrazaca uporabe broj 1,2 i 5|Borna Matković|26\.10.2025.|
+|0\.9|Sekvencijski dijagrami (2. i 3.)|Dorotea Perković|26\.10.2025.|
 
