@@ -11,4 +11,5 @@
 |0\.9|Sekvencijski dijagrami (2. i 3.)|Dorotea Perković|26\.10.2025.|
 |1\.0|Opis obrazaca uporabe (1. - 10.)|Ivano Markić|26\.10.2025.|
 |1\.1|Sekvencijski dijagrami (1.)|Tea Poplašen|26\.10.2025.|
+|1\.2|Opis obrazaca uporabe (11. - 20.)|Jakov Jauk|26\.10.2025.|
 
