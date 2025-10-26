@@ -36,6 +36,12 @@ Cilj predstaviti kratki opis ključnih sastanaka, **donesenih odluka **i zaduže
 | Dijagram obrazaca | K | K | S | S | K | K |
 | Sekvencijski dijagrami | S | K | K | K | K | S |
 
+Legenda:
+V (Vodi),
+S (Sudjeluje),
+K (Konzultira se),
+- (Nije direktno uključen) 
+
 _**Kontinuirano osvježavanje**_
 
 Napomena: Doprinose u aktivnostima treba navesti u satima po članovima grupe po
