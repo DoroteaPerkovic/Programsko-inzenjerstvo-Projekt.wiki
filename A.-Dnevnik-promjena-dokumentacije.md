@@ -7,4 +7,5 @@
 |0\.5|Ispunjavanje tablice funkcionalnih zahtjeva|Ivano Markić|18\.10.2025.|
 |0\.6|Ispunjavanje tablice nefunkcionalnih zahtjeva|Jakov Jauk|18\.10.2025.|
 |0\.7|Zainteresirane skupine i mogućnost prilagodbe rješenja|Luka Matešković|19\.10.2025.|
+|0\.8|Dijagrami obrazaca uporabe broj 1,2 i 5|Borna Matešković|26\.10.2025.|
 
