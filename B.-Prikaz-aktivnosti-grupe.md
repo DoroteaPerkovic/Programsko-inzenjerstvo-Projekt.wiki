@@ -6,29 +6,35 @@ _**Kontinuirano osvježavanje**_
 U ovom dijelu potrebno je redovito osvježavati dnevnik sastajanja/tjedni izvještaj aktivnosti prema predlošku.
 Cilj predstaviti kratki opis ključnih sastanaka, **donesenih odluka **i zaduženja s tjednih sastanaka.
 1. sastanak
-* Datum: u ovom formatu: 9. listopada 2025.
+* Datum: 9. listopada 2025.
 * Prisustvovali: Tea Poplašen, Jakov Jauk, Ivano Markić, Borna Matković, Luka Matešković, Dorotea Perković 
 * Teme sastanka:
 > * detaljan opis načina rada
 > * opis zadatka
 2. sastanak
-* Datum: u ovom formatu: 15. listopada 2025.
+* Datum: 15. listopada 2025.
 * Prisustvovali: Tea Poplašen, Jakov Jauk, Ivano Markić, Borna Matković, Luka Matešković, Dorotea Perković
 * Teme sastanka:
 > * uspostavljena WhatsApp grupa
 > * podjela uloga
+3. sastanak
+* Datum: 23. listopada 2025.
+* Prisustvovali: Tea Poplašen, Jakov Jauk, Ivano Markić, Borna Matković, Luka Matešković, Dorotea Perković
+* Teme sastanka:
+> * prezentiranje obavljenih zadataka asistentu
+> * rješavanje nedoumica
+> * rasprava o sljedećim zadacima
 
-# Plan rada  
+# Plan rada
+# Tablica aktivnosti  
 | Aktivnost | Dorotea Perković | Jakov Jauk | Luka Matešković | Borna Matković | Ivano Markić | Tea Poplašen |
 |---|:---:|:---:|:---:|:---:|:---:|:---:|
-| Upravljanje projektom | - | - | - | - | - | - |
-| Opis projektnog zadatka | - | - | - | - | - | - |
-| Funkcionalni zahtjevi | - | - | - | - | - | - |
-| Opis pojedinih obrazaca | - | - | - | - | - | - |
-| Dijagram obrazaca | - | - | - | - | - | - |
-| Sekvencijski dijagrami | - | - | - | - | - | - |
-
-# Tablica aktivnosti
+| Upravljanje projektom | V | S/K | S/K | S/K | S/K | S/K |
+| Opis projektnog zadatka | S | - | S | - | - | S |
+| Funkcionalni zahtjevi | - | S | - | S | S | - |
+| Opis pojedinih obrazaca | K | S | K | K | S | K |
+| Dijagram obrazaca | K | K | S | S | K | K |
+| Sekvencijski dijagrami | S | K | K | K | K | S |
 
 _**Kontinuirano osvježavanje**_
 
