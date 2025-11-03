@@ -13,3 +13,4 @@
 |1\.1|Sekvencijski dijagrami (1.)|Tea Poplašen|26\.10.2025.|
 |1\.2|Opis obrazaca uporabe (11. - 20.)|Jakov Jauk|26\.10.2025.|
 |1\.3|Dijagrami obrazaca uporabe broj 3 i 4|Luka Matešković|26\.10.2025.|
+|1\.4|Baza podataka |Tea Poplašen|3\.11.2025.|
