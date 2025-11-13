@@ -30,7 +30,12 @@ Cilj predstaviti kratki opis ključnih sastanaka, **donesenih odluka **i zaduže
 * Teme sastanka:
 > * podjela uloga
 > * detaljna rasprava o daljnjem napretku rasprave
-
+5. sastanak
+* Datum: 13. studenoga 2025.
+* Prisustvovali: Tea Poplašen, Jakov Jauk, Ivano Markić, Borna Matković, Luka Matešković, Dorotea Perković
+* Teme sastanka:
+> * prezentiranje obavljenih zadataka asistentu prije prve predaje
+> * rješavanje nedoumica
 
 
 # Plan rada
