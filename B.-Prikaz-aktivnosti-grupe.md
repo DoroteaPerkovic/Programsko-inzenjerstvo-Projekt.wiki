@@ -48,12 +48,10 @@ Cilj predstaviti kratki opis ključnih sastanaka, **donesenih odluka **i zaduže
 | Opis pojedinih obrazaca | K | S | K | K | S | K |
 | Dijagram obrazaca | K | K | S | S | K | K |
 | Sekvencijski dijagrami | S | K | K | K | K | S |
-| Opis ostalih zahtjeva | - | - | - | - | - | - |
-| Arhitektura i dizajn sustava | - | - | - | - | - | - |
-| Baza podataka | - | - | - | - | - | - |
-| Dijagram razreda | - | - | - | - | - | - |
-| Dijagram stanja | - | - | - | - | - | - |
-| Dijagram aktivnosti | - | - | - | - | - | - |
+| Opis ostalih zahtjeva | S | S | S | S | S | S |
+| Arhitektura i dizajn sustava | S | K | K | K | S | S |
+| Baza podataka | - | S | S | - | K | V |
+| Dijagram razreda | - | K | K | - | V | - |
 
 Legenda:
 V (Vodi),
