@@ -101,8 +101,12 @@ na stavku Contributors.
 
 # Kjučni izazovi i rješenja
 
-* Zaključno
-* Opis izazova: Glavni izazovi tijekom projekta (npr. kašnjenje u razvoju, tehnički problemi).
-* Rješenja: Način na koji su izazovi riješeni, kao i naučene lekcije koje su doprinijele napretku tima.
+## Izazovi prve predaje
+
+Opis izazova:
+Tijekom razvoja prve verzije projekta susreli smo se s izazovima u implementaciji osnovnih funkcionalnosti backend-a i povezivanju s frontend-om, posebno oko autentifikacije korisnika. Pojavljivali su se i manji Git konflikti prilikom spajanja promjena među članovima tima.
+
+Rješenja i naučene lekcije:
+Izazovi su prevladani prioritiziranjem osnovnih funkcionalnosti te redovitim koordiniranjem rada u Git-u. Naučili smo koliko je važno planirati razvoj i testirati integraciju frontenda i backend-a već u ranim fazama, što je doprinijelo boljoj organizaciji i uspješnoj prvoj verziji projekta.
 
 
