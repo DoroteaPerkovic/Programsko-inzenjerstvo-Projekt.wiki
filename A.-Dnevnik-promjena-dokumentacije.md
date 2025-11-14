@@ -16,3 +16,4 @@
 |1\.4|Baza podataka |Tea Poplašen|3\.11.2025.|
 |1\.5| Arh. i dizajn sustava (Organizacija sustava na visokoj razini, Organizacija aplikacije) |Dorotea Perković|11\.11.2025.|
 |1\.6|Arhitektura i dizajn sustava |Tea Poplašen|13\.11.2025.|
+|1\.7|Promjena i dovršavanje dijagrama razreda |Ivano Markić|14\.11.2025.|
