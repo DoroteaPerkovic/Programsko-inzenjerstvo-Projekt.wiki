@@ -17,4 +17,5 @@
 |1\.5| Arh. i dizajn sustava (Organizacija sustava na visokoj razini, Organizacija aplikacije) |Dorotea Perković|11\.11.2025.|
 |1\.6|Arhitektura i dizajn sustava |Tea Poplašen|13\.11.2025.|
 |1\.7|Promjena i dovršavanje dijagrama razreda |Ivano Markić|14\.11.2025.|
-|1\.8|Ispitivanje programskog rješenja prt1.|Dorotea Perković|17\.01.2026.|
+|1\.8|Tehnologije za implementaciju aplikacije|Borna Matković|15\.01.2026.|
+|1\.9|Ispitivanje programskog rješenja prt1.|Dorotea Perković|17\.01.2026.|
