@@ -52,6 +52,15 @@ Cilj predstaviti kratki opis ključnih sastanaka, **donesenih odluka **i zaduže
 | Arhitektura i dizajn sustava | S | K | K | K | S | S |
 | Baza podataka | - | S | S | - | K | V |
 | Dijagram razreda | - | K | K | - | V | - |
+| Dijagram aktivnosti | - | K | K | - | K | V |
+| Dijagram komponenti | - | K | K | - | K | V |
+| Korištene tehnologije i alati | K | K | K | V | K | K |
+| Ispitivanje programskog rješenja | S | - | - | - | - | S |
+| Dijagram razmještaja | - | K | K | - | K | V |
+| Upute za puštanje u pogon | V | - | - | - | - | - |
+| Dnevnik sastajanja | S | - | - | - | - | S |
+| Zaključak i budući rad | - | - | - | V | - | - |
+| Popis literature | V | - | - | - | - | - |
 
 Legenda:
 V (Vodi),
