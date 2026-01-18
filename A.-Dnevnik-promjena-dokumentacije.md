@@ -19,3 +19,4 @@
 |1\.7|Promjena i dovršavanje dijagrama razreda |Ivano Markić|14\.11.2025.|
 |1\.8|Tehnologije za implementaciju aplikacije|Borna Matković|15\.01.2026.|
 |1\.9|Ispitivanje programskog rješenja prt1. i upute za puštanje u pogon|Dorotea Perković|17\.01.2026.|
+|2\.0|Ispitivanje programskog rješenja prt2.|Dorotea Perković|18\.01.2026.|
