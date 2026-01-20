@@ -60,46 +60,13 @@ Cilj predstaviti kratki opis ključnih sastanaka, **donesenih odluka **i zaduže
 | Upute za puštanje u pogon | V | - | - | - | - | - |
 | Dnevnik sastajanja | S | - | - | - | - | S |
 | Zaključak i budući rad | - | - | - | V | - | - |
-| Popis literature | V | - | - | - | - | - |
+| Popis literature | S | S | S | S | S | S |
 
 Legenda:
 V (Vodi),
 S (Sudjeluje),
 K (Konzultira se),
 \- (Nije direktno uključen) 
-
-_**Kontinuirano osvježavanje**_
-
-Napomena: Doprinose u aktivnostima treba navesti u satima po članovima grupe po
-aktivnosti. Potrebno je navesti koliko je sati koja osoba uložila u pojedinu komponentu, možete oblikovati tablicu ili ispisati za svaku osobu.
-
-* Upravljanje projektom
-* Opis projektnog zadatka
-* Funkcionalni zahtjevi
-* Opis pojedinih obrazaca
-* Dijagram obrazaca
-* Sekvencijski dijagrami
-* Opis ostalih zahtjeva
-* Arhitektura i dizajn sustava
-* Baza podataka
-* Dijagram razreda
-* Dijagram stanja
-* Dijagram aktivnosti
-* Dijagram komponenti
-* Korištene tehnologije i alati
-* Ispitivanje programskog rješenja
-* Dijagram razmještaja
-* Upute za puštanje u pogon
-* Dnevnik sastajanja
-* Zaključak i budući rad
-* Popis literature
-* Dodatne stavke kako ste podijelili
-* izradu aplikacije
-* npr. izrada početne stranice
-* izrada baze podataka
-* spajanje s bazom podataka
-* izrada prezentacije
-
 
 # Dijagram pregleda promjena 
 
@@ -118,4 +85,11 @@ Tijekom razvoja prve verzije projekta susreli smo se s izazovima u implementacij
 Rješenja i naučene lekcije:
 Izazovi su prevladani prioritiziranjem osnovnih funkcionalnosti te redovitim koordiniranjem rada u Git-u. Naučili smo koliko je važno planirati razvoj i testirati integraciju frontenda i backend-a već u ranim fazama, što je doprinijelo boljoj organizaciji i uspješnoj prvoj verziji projekta.
 
+## Izazovi druge predaje
+
+Opis izazova:
+Tijekom druge faze razvoja projekta fokus je bio na proširivanju postojećih funkcionalnosti, implementaciji složenije poslovne logike te poboljšanju korisničkog sučelja. Kao izazovi su se pojavili usklađivanje frontenda s promjenama u backend API-ju, obrada rubnih slučajeva (npr. validacija podataka i statusi sastanaka) te osiguravanje ispravnog tijeka rada kroz aplikaciju. Također, bilo je potrebno dodatno uskladiti rad članova našeg tima s radom članova drugih timova.
+
+Rješenja i naučene lekcije:
+Izazovi su riješeni jasnijom podjelom zadataka, češćom komunikacijom unutar tima i postupnim testiranjem funkcionalnosti nakon svake veće promjene. Naučili smo koliko je važno dosljedno definirati API ugovore između frontenda i backend-a, kao i pravovremeno rješavati potencijalne konflikte u Git-u. Ova faza razvoja doprinijela je stabilnijoj aplikaciji, boljem korisničkom iskustvu i kvalitetnijoj pripremi projekta za daljnji razvoj.
 
