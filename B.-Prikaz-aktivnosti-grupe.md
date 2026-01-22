@@ -65,10 +65,24 @@ K (Konzultira se),
 
 # Dijagram pregleda promjena 
 
-Prenijeti dijagram pregleda promjena nad datotekama projekta. Potrebno je na kraju
-projekta generirane grafove s githuba prenijeti u ovo poglavlje dokumentacije. Dijagrami
-za vlastiti projekt se mogu preuzeti s github.com stranice, u izborniku Repository, pritiskom
-na stavku Contributors.
+<img src="https://github.com/DoroteaPerkovic/Programsko-inzenjerstvo-Projekt/blob/main/dokumentacija/aktivnost/Commits%20over%20time.png?raw=true" height="300"/>
+<img src="https://github.com/DoroteaPerkovic/Programsko-inzenjerstvo-Projekt/blob/main/dokumentacija/aktivnost/IvanoMarkic's%20Commits.png?raw=true"  height="200" />
+<img src="https://github.com/DoroteaPerkovic/Programsko-inzenjerstvo-Projekt/blob/main/dokumentacija/aktivnost/teapoplasen's%20Commits.png?raw=true"height="200" />
+<img src="https://github.com/DoroteaPerkovic/Programsko-inzenjerstvo-Projekt/blob/main/dokumentacija/aktivnost/jakovjauk's%20Commits.png?raw=true"height="200"/>
+<img src="https://github.com/DoroteaPerkovic/Programsko-inzenjerstvo-Projekt/blob/main/dokumentacija/aktivnost/LukaMateskovic1's%20Commits.png?raw=true"height="200" />
+<img src="https://github.com/DoroteaPerkovic/Programsko-inzenjerstvo-Projekt/blob/main/dokumentacija/aktivnost/BornaMatkovic's%20Commits.png?raw=true" height="200" />
+<img src="https://github.com/DoroteaPerkovic/Programsko-inzenjerstvo-Projekt/blob/main/dokumentacija/aktivnost/DoroteaPerkovic's%20Commits.png?raw=true"height="200"/>
+
+### Ispravan broj commitova svake osobe: zbog promjene imena/računa na grafovima se ne prikazuje pravilan broj commitova.
+
+    80  Dorotea Perković
+    50  LukaMateskovic1
+    22  teapoplasen
+    20  Ivano
+    12  Jakov Jauk
+     7  BornaMatkovic
+     6  Borna Matkovic
+     5  Ivano Markić
 
 # Kjučni izazovi i rješenja
 
