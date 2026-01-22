@@ -1,10 +1,5 @@
 TO DO 
 
-#Dnevnik sastajanja
-_**Kontinuirano osvježavanje**_
-
-U ovom dijelu potrebno je redovito osvježavati dnevnik sastajanja/tjedni izvještaj aktivnosti prema predlošku.
-Cilj predstaviti kratki opis ključnih sastanaka, **donesenih odluka **i zaduženja s tjednih sastanaka.
 1. sastanak
 * Datum: 9. listopada 2025.
 * Prisustvovali: Tea Poplašen, Jakov Jauk, Ivano Markić, Borna Matković, Luka Matešković, Dorotea Perković 
@@ -60,7 +55,7 @@ Cilj predstaviti kratki opis ključnih sastanaka, **donesenih odluka **i zaduže
 | Upute za puštanje u pogon | V | - | - | - | - | - |
 | Dnevnik sastajanja | S | - | - | - | - | S |
 | Zaključak i budući rad | - | - | - | V | - | - |
-| Popis literature | S | S | S | S | S | S |
+| Popis literature | S | K | K | K | K | K |
 
 Legenda:
 V (Vodi),
