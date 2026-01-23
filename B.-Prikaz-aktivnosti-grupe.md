@@ -32,6 +32,12 @@ TO DO
 > * prezentiranje obavljenih zadataka asistentu prije prve predaje
 > * rješavanje nedoumica
 6. sastanak
+* Datum: 8. siječnja 2026.
+* Prisustvovali: Tea Poplašen, Jakov Jauk, Ivano Markić, Borna Matković, Luka Matešković, Dorotea Perković
+* Teme sastanka:
+> * rasprava vezana za zadnju predaju
+> * popravak grešaka prve predaje
+7. sastanak
 * Datum: 14. siječnja 2026.
 * Prisustvovali: Tea Poplašen, Jakov Jauk, Ivano Markić, Borna Matković, Luka Matešković, Dorotea Perković
 * Teme sastanka:
