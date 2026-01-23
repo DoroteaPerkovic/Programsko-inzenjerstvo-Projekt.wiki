@@ -5,3 +5,4 @@
 4. Bro code, React Full Course for Beginners [Video] (16. siječnja 2024.). dostupno: https://www.youtube.com/watch?v=CgkZ7MvWUAA
 5. SeleniumHQ, Selenium Documentation, dostupno: [https://www.selenium.dev/documentation/](https://www.selenium.dev/documentation/?utm_source=chatgpt.com)
  (posjećeno: 17. siječnja 2026.)
+6. PedroTech, Python Django REST API In 30 Minutes - Django Tutorial [Video], dostupno: https://www.youtube.com/watch?v=NoLF7Dlu5mc
